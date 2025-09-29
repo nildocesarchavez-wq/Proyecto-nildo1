@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mi Portafolio Personal</title>
+    <link rel="stylesheet" href="recursos/css/style.css">
+    <link rel="stylesheet" href="recursos/css/componentes/">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html" style="text-decoration: none; color: inherit;">Mi Nombre</a></h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="sobre-mi.html" class="nav-link">Sobre Mí</a></li>
+                    <li><a href="mis-trabajos/index.html" class="nav-link">Mis Trabajos</a></li>
+                    <li><a href="galeria/index.html" class="nav-link">Galería</a></li>
+                    <li><a href="blog/index.html" class="nav-link">Blog</a></li>
+                    <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero de la página -->
+    <section class="page-hero">
+        <div class="container">
+            <h2 class="page-title">Contacto</h2>
+            <p class="page-subtitle">¡Me encantaría conocerte! No dudes en escribirme</p>
+        </div>
+    </section>
+
+    <!-- Sección principal de contacto -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Formulario de contacto -->
+                <div class="contact-form-section">
+                    <h3 class="section-title-left">Envíame un mensaje</h3>
+                    <p class="form-description">
+                        ¿Tienes alguna pregunta, propuesta o simplemente quieres saludar? 
+                        Completa el formulario y te responderé lo antes posible.
+                    </p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <input type="text" id="subject" name="subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Cuéntame, ¿en qué puedo ayudarte?"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="privacy" name="privacy" required>
+                                <span class="checkmark"></span>
+                                Acepto que mis datos sean utilizados para responder a mi consulta
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary form-submit">Enviar mensaje</button>
+                    </form>
+                    
+                    <div id="form-message" class="form-message" style="display: none;"></div>
+                </div>
+
+                <!-- Información de contacto -->
+                <div class="contact-info-section">
+                    <h3 class="section-title-left">Otras formas de contacto</h3>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>miemail@ejemplo.com</p>
+                                <a href="mailto:miemail@ejemplo.com" class="contact-link">Enviar email</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-details">
+                                <h4>Teléfono</h4>
+                                <p>+1 (555) 123-4567</p>
+                                <a href="tel:+15551234567" class="contact-link">Llamar</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Ubicación</h4>
+                                <p>Ciudad, País</p>
+                                <span class="contact-note">Disponible para videollamadas</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Redes sociales -->
+                    <div class="social-contact">
+                        <h4>Sígueme en redes sociales</h4>
+                        <div class="social-links-extended">
+                            <a href="#" class="social-link-ext instagram">
+                                <img src="assets/images/icons/social-media/instagram.svg" alt="Instagram">
+                                <span>@miusuario</span>
+                            </a>
+                            <a href="#" class="social-link-ext facebook">
+                                <img src="assets/images/icons/social-media/facebook.svg" alt="Facebook">
+                                <span>Mi Nombre</span>
+                            </a>
+                            <a href="#" class="social-link-ext twitter">
+                                <img src="assets/images/icons/social-media/twitter.svg" alt="Twitter">
+                                <span>@miusuario</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Disponibilidad -->
+                    <div class="availability">
+                        <h4>Mi disponibilidad</h4>
+                        <div class="availability-info">
+                            <div class="availability-item">
+                                <span class="day">Lun - Vie</span>
+                                <span class="hours">9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="availability-item">
+                                <span class="day">Sábados</span>
+                                <span class="hours">10:00 AM - 2:00 PM</span>
+                            </div>
+                            <div class="availability-item">
+                                <span class="day">Domingos</span>
+                                <span class="hours">Solo emergencias</span>
+                            </div>
+                        </div>
+                        <p class="availability-note">
+                            * Horarios en zona horaria local. Respondo emails dentro de 24-48 horas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h3 class="section-title">Preguntas frecuentes</h3>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4 class="faq-question">¿Cuánto tardas en responder?</h4>
+                    <p class="faq-answer">
+                        Generalmente respondo dentro de 24-48 horas. Si es algo urgente, 
+                        puedes indicarlo en el asunto del mensaje.
+                    </p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4 class="faq-question">¿Realizas videollamadas?</h4>
+                    <p class="faq-answer">
+                        ¡Por supuesto! Me encanta conocer personas nuevas. Podemos coordinar 
+                        una videollamada en el horario que sea conveniente para ambos.
+                    </p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4 class="faq-question">¿Compartes tu CV?</h4>
+                    <p class="faq-answer">
+                        Sí, puedes descargar mi CV actualizado 
+                        <a href="assets/docs/cv.pdf" target="_blank" class="inline-link">aquí</a> 
+                        o pedírmelo por email.
+                    </p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4 class="faq-question">¿Estás disponible para colaboraciones?</h4>
+                    <p class="faq-answer">
+                        Me interesan mucho las colaboraciones interesantes. Cuéntame sobre 
+                        tu proyecto y veamos si podemos trabajar juntos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Conecta conmigo</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <img src="assets/images/icons/social-media/instagram.svg" alt="Instagram">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="assets/images/icons/social-media/facebook.svg" alt="Facebook">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="assets/images/icons/social-media/twitter.svg" alt="Twitter">
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="sobre-mi.html">Sobre Mí</a></li>
+                        <li><a href="galeria/index.html">Galería</a></li>
+                        <li><a href="blog/index.html">Blog</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

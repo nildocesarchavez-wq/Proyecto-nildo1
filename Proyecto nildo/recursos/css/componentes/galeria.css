@@ -1,0 +1,635 @@
+/* ===== CSS ESPECÍFICO PARA GALERÍA ===== */
+
+/* Hero de la galería */
+.gallery-hero {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.gallery-hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.gallery-title {
+    font-size: var(--font-size-4xl);
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.gallery-subtitle {
+    font-size: var(--font-size-xl);
+    opacity: 0.9;
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.gallery-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.gallery-stat {
+    text-align: center;
+}
+
+.gallery-stat .stat-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.gallery-stat .stat-label {
+    font-size: var(--font-size-base);
+    opacity: 0.9;
+}
+
+/* Navegación de la galería */
+.gallery-nav {
+    background-color: var(--background-light);
+    border-bottom: 1px solid var(--border-light);
+    padding: 1rem 0;
+    position: sticky;
+    top: 70px;
+    z-index: 100;
+}
+
+.gallery-nav-links {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.gallery-nav-link {
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-weight: 500;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.gallery-nav-link:hover,
+.gallery-nav-link.active {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* Galería destacada */
+.featured-gallery {
+    padding: 4rem 0;
+}
+
+.featured-photos {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    height: 500px;
+}
+
+.featured-photo {
+    position: relative;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.featured-photo:hover {
+    transform: scale(1.02);
+    box-shadow: var(--shadow-medium);
+}
+
+.main-photo {
+    height: 100%;
+}
+
+.featured-photos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.featured-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    padding: 2rem;
+    transform: translateY(100%);
+    transition: var(--transition);
+}
+
+.featured-photo:hover .photo-overlay {
+    transform: translateY(0);
+}
+
+.photo-info h4 {
+    font-size: var(--font-size-xl);
+    margin-bottom: 0.5rem;
+}
+
+.photo-info h5 {
+    font-size: var(--font-size-base);
+    margin-bottom: 0.25rem;
+}
+
+.photo-info p {
+    opacity: 0.8;
+    margin-bottom: 1rem;
+}
+
+.photo-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.photo-link:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Sección de viajes */
+.travel-section {
+    background-color: var(--background-gray);
+    padding: 4rem 0;
+}
+
+.section-description {
+    text-align: center;
+    font-size: var(--font-size-lg);
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    line-height: 1.7;
+}
+
+.travel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.travel-card {
+    background-color: var(--background-light);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-light);
+    transition: var(--transition);
+}
+
+.travel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.travel-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.travel-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.travel-card:hover .travel-image img {
+    transform: scale(1.05);
+}
+
+.travel-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: var(--font-size-small);
+    font-weight: 500;
+}
+
+.travel-content {
+    padding: 2rem;
+}
+
+.travel-title {
+    font-size: var(--font-size-xl);
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.travel-description {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.travel-details {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    font-size: var(--font-size-small);
+    color: var(--text-light);
+}
+
+.travel-link {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.travel-link:hover {
+    color: var(--primary-color);
+}
+
+.view-all-travels {
+    text-align: center;
+}
+
+/* Sección de momentos */
+.moments-section {
+    padding: 4rem 0;
+}
+
+.moments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.moment-category {
+    background-color: var(--background-light);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.moment-category:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.moment-header {
+    margin-bottom: 2rem;
+}
+
+.moment-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.moment-header h4 {
+    font-size: var(--font-size-xl);
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.moment-count {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: var(--font-size-small);
+    font-weight: 500;
+}
+
+.moment-preview {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    justify-content: center;
+}
+
+.moment-preview img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--background-gray);
+}
+
+.moment-description {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.moment-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.moment-link:hover {
+    color: var(--accent-color);
+}
+
+/* Fotos recientes */
+.recent-photos {
+    background-color: var(--background-gray);
+    padding: 4rem 0;
+}
+
+.photos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.photo-item {
+    position: relative;
+    aspect-ratio: 1;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.photo-item:hover {
+    transform: scale(1.02);
+    box-shadow: var(--shadow-medium);
+}
+
+.photo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-info-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    color: white;
+    padding: 1rem;
+    transform: translateY(100%);
+    transition: var(--transition);
+}
+
+.photo-item:hover .photo-info-overlay {
+    transform: translateY(0);
+}
+
+.photo-info-overlay h5 {
+    font-size: var(--font-size-base);
+    margin-bottom: 0.25rem;
+}
+
+.photo-info-overlay p {
+    font-size: var(--font-size-small);
+    opacity: 0.8;
+}
+
+/* Modal de fotos */
+.photo-modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    animation: fadeIn 0.3s ease-in;
+}
+
+.modal-content {
+    position: relative;
+    margin: auto;
+    padding: 2rem;
+    width: 90%;
+    max-width: 800px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-image {
+    max-width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-medium);
+}
+
+.modal-info {
+    text-align: center;
+    color: white;
+    margin-top: 2rem;
+}
+
+.modal-info h4 {
+    font-size: var(--font-size-xl);
+    margin-bottom: 0.5rem;
+}
+
+.modal-info p {
+    font-size: var(--font-size-base);
+    opacity: 0.8;
+}
+
+.close-modal {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.close-modal:hover {
+    opacity: 0.7;
+    transform: scale(1.1);
+}
+
+.modal-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.modal-prev,
+.modal-next {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    font-size: 2rem;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: var(--transition);
+    pointer-events: all;
+}
+
+.modal-prev:hover,
+.modal-next:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Estados de hover mejorados */
+.travel-card,
+.moment-category,
+.photo-item {
+    animation: slideUp 0.6s ease-out;
+}
+
+/* Efectos especiales para la galería */
+.featured-photo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 0.1) 100%);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.featured-photo:hover::before {
+    opacity: 1;
+}
+
+/* Efecto de parallax sutil en el hero */
+.gallery-hero {
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Mejoras visuales adicionales */
+.travel-badge,
+.moment-count {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.photo-item img,
+.featured-photo img,
+.travel-image img {
+    transition: transform 0.5s ease;
+}
+
+/* Responsive específico para galería */
+@media screen and (max-width: 768px) {
+    .gallery-stats {
+        gap: 1.5rem;
+    }
+    
+    .featured-photos {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+    
+    .main-photo {
+        height: 300px;
+    }
+    
+    .featured-photos-grid {
+        grid-template-columns: 1fr 1fr;
+        height: 200px;
+    }
+    
+    .travel-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .moments-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .photos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+    }
+    
+    .modal-content {
+        padding: 1rem;
+    }
+    
+    .modal-image {
+        max-height: 60vh;
+    }
+    
+    .close-modal {
+        top: 1rem;
+        right: 1rem;
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .gallery-hero {
+        padding: 2rem 0;
+    }
+    
+    .gallery-title {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .gallery-stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .photos-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .featured-photos-grid {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    
+    .moment-preview img {
+        width: 50px;
+        height: 50px;
+    }
+}
